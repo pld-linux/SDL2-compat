@@ -4,12 +4,12 @@
 
 Summary:	SDL2 compatibility layer that uses SDL3 behind the scenes
 Name:		SDL2-compat
-Version:	2.32.66
+Version:	2.32.68
 Release:	1
 License:	Zlib (BSD-like)
 Group:		Libraries
 Source0:	http://www.libsdl.org/release/sdl2-compat-%{version}.tar.gz
-# Source0-md5:	3b46a84df46aa8e42eceb44089e1399a
+# Source0-md5:	1c5594cf711be75ffca88586a4d8781e
 Patch0:		SDL2-config.patch
 URL:		http://www.libsdl.org/
 BuildRequires:	SDL3-devel
